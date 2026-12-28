@@ -25,6 +25,9 @@ Repositório criado para documentar minha evolução prática na série **Servid
 > Primeiramente preparar o ambiente e agir de forma correta, utilizando Virtualbox e do Ubuntu Server 26.04 em seguida fazer o provisionamento dos recursos para então partir para a instalação do nosso Server, realizei o particionamento manual de maneira mais profissional e visando uma futura expansão de armazenamento, o proximo passo foi atualizar o sistema, configurar um ip fixo para o server, a instalação de algumas ferramentas e a configuração do firewall para que fosse possivel a comunicação remota com a ferramenta PUTTY, sempre fazendo um snapshot antes de qualquer alteração para garantir uma solução rápida de possiveis problemas de configuração.  
 > (Durante essas praticas tive problemas com DNS, mas com algumas pesquisas logo descobri que a solução estaria na configuraçao do arquivo de configuração em /etc/netplan/)
 > E esse foi um breve resumo sobre as práticas das aulas 01 a 10.
+>
+> ### Evidências (Aulas 01 a 10)
+![Progresso das aulas 01 a 10](./imagens/progresso-aulas-01-a-10.png)
 
 ## Status do Progresso
 - **Resumo geral:** Aulas 01 a 10 consolidadas acima.
