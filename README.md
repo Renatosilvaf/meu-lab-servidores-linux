@@ -34,4 +34,5 @@ Repositório criado para documentar minha evolução prática na série **Servid
 - **Diário detalhado:** a partir da Aula 11, cada prática tem seu próprio arquivo na pasta [`anotacoes/`](./anotacoes).
 
 ## Índice das Anotações
-- [Aula 11 — (título da aula)](./anotacoes/aula-11.md) *(em andamento)*
+- [Aula 11 — Instalação e Configuração do Apache e PHP](./anotacoes/aula-11.md) *✅*
+- [Aula 12 — Instalação e Segurança do MariaDB](./anotacoes/aula-12.md) *✅*
