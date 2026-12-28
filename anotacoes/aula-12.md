@@ -29,7 +29,6 @@ Instalar o servidor e o cliente **MariaDB** (compatível com MySQL), validar o s
    Em seguida, testei alguns comandos SQL básicos dentro do prompt do MariaDB.
 
 ## Evidências
-> Se tirar um print do status do MariaDB ou do acesso ao banco, salve em `imagens/` e descomente a linha abaixo:
 
  ![Acesso ao MariaDB pelo terminal](/imagens/aula-12-mariadb-e-mysql.png)
 
